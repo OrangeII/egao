@@ -98,7 +98,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} OrangeII. Built with Docusaurus.`,
+      copyright: `Made by OrangeII. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,
