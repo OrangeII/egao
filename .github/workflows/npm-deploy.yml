@@ -7,7 +7,8 @@ on:
     paths:
       - "package.json"
       - "packages/**"
-      - "src/**"
+      - "src/parts.ts"
+      - "src/main.css"
   workflow_dispatch:
 
 permissions:
